@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1014341391865",
+    "project_id": "mon-ecommerce-flutter-88974",
+    "storage_bucket": "mon-ecommerce-flutter-88974.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014341391865:android:7892c0ab5629fea394d928",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1014341391865-hr5vltqd6t13hotq29m2b5vcoa1cpova.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdhX-Lk3PJA7Ym7RIKCeGDFaGWaAabDD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1014341391865-hr5vltqd6t13hotq29m2b5vcoa1cpova.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1014341391865-6efd77909ho97bedtu77tdm7tdltuumj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
