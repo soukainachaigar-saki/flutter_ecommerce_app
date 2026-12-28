@@ -31,3 +31,26 @@ lib/
 ├── widgets/
 ├── firebase_options.dart
 └── main.dart
+Installation et lancement
+Cloner le dépôt :
+
+Bash
+git clone [https://github.com/soukainachaigar-saki/flutter_ecommerce_app.git](https://github.com/soukainachaigar-saki/flutter_ecommerce_app.git)
+Accéder au dossier du projet :
+
+Bash
+cd flutter_ecommerce_app
+Installer les dépendances :
+
+Bash
+flutter pub get
+Lancer l'application :
+
+Bash
+flutter run -d chrome
+Auteur
+Soukaina Chaigar et hajar khiyare — soukainachaigar-saki
+
+
+Pour la section **About** (la roue crantée en haut à droite sur GitHub), vous pouvez coller cette courte description :
+> `Application E-Commerce développée avec Flutter, Firebase (Auth & Firestore) et Provider.`
